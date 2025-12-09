@@ -1,0 +1,94 @@
+.navbar {
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(10px);
+  padding: 20px 80px;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.navbar-transparent {
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-size: 32px;
+  font-weight: 900;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  cursor: pointer;
+  letter-spacing: -1px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.navbar-links button {
+  padding: 12px 32px;
+  border: 2px solid transparent;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.navbar-links button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.navbar-links button.secondary {
+  background: transparent;
+  color: #667eea;
+  border-color: #667eea;
+}
+
+.navbar-links button.secondary:hover {
+  background: #667eea;
+  color: white;
+}
+
+.navbar-links button.logout-button {
+  background: #e74c3c;
+  border-color: #e74c3c;
+}
+
+.navbar-links button.logout-button:hover {
+  background: #c0392b;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 16px 25px;
+  }
+  
+  .navbar-brand {
+    font-size: 24px;
+  }
+  
+  .navbar-links {
+    gap: 12px;
+  }
+  
+  .navbar-links button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+
